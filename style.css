@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+img {
+  max-width: 100%;
+}
+
 main {
   box-sizing: border-box;
   width: 100%;
@@ -1917,11 +1921,7 @@ body {
   overflow-x: hidden;
 }
 
-img {
-  max-width: 100%;
-}
-
-@media screen and (max-width: 985px) {
+@media (width <= 985px) {
   .together-image,
   .work-togther-image {
     width: 100%;
@@ -1958,7 +1958,7 @@ img {
   }
 }
 
-@media screen and (max-width: 440px) {
+@media (width <= 440px) {
   .hero-image,
   .work-image,
   .extension-image,
