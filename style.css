@@ -1909,3 +1909,106 @@ div.btm-left a:hover {
   }
 
 }
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+@media screen and (max-width: 985px) {
+  .together-image,
+  .work-togther-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .together-container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .together-content {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .price-list-container {
+    width: 100%;
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .free-cart,
+  .personal-cart,
+  .organize-cart {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .hero-image,
+  .work-image,
+  .extension-image,
+  .customise-image,
+  .data-image,
+  .app-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .together-image,
+  .work-togther-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .price-list-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .free-cart,
+  .personal-cart,
+  .organize-cart {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 24px 20px;
+  }
+
+  .cart-one,
+  .cart-two,
+  .cart-three {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .ternimonial-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .info-container {
+    width: 100%;
+  }
+}
