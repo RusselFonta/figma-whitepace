@@ -4,12 +4,18 @@ A responsive landing page for Whitepace, designed to showcase its productivity a
 
 ## Live Demo
 
-[View Live Website](ADD_YOUR_DEPLOYED_WEBSITE_LINK_HERE)
+[View Live Website](https://russelfonta.github.io/figma-whitepace/)
 
 ## Built With
 
 - HTML5 – Structure and content of the webpage.
 - CSS3 – Styling, layout, and responsive design.
+
+## Mobile Website Preview
+
+Here is a preview of the Whitepace landing page on a mobile screen.
+
+![Whitepace Mobile Preview](asset/image/demo_image.PNG)
 
 ## Features
 
