@@ -1581,10 +1581,22 @@ div.btm-left a:hover {
     flex: 1;
   }
 
-  .ternimonial-card {
-    scrollbar-width: none;
-    overflow-y: hidden;
-  }
+.ternimonial-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 32px;
+}
+
+.cart-one,
+.cart-two,
+.cart-three {
+  width: 100%;
+  max-width: 400px;
+  flex: none;
+  height: auto;
+}
 
   .info-container {
     flex-direction: column;
@@ -1859,7 +1871,7 @@ div.btm-left a:hover {
     height: 200px;
   }
 
-   .ternimonial-card {
+  .ternimonial-card {
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -1879,11 +1891,8 @@ div.btm-left a:hover {
     padding: 24px 20px;
   }
 
-  .ternimonial-card {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    gap: 24px;
+  .ternimonial-header h4 {
+    font-size: 36px;
   }
 
   .try-container h2 {
