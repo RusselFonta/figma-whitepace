@@ -58,7 +58,7 @@ header {
   align-items: center;
 }
 
-h1 {
+.logo p {
   color: #fff;
   font-weight: 700;
   font-size: 28px;
@@ -158,7 +158,7 @@ h1 {
   height: 360px;
 }
 
-.hero-content h4 {
+.hero-content h1 {
   font-weight: 700;
   font-size: 64px;
   line-height: 100%;
@@ -230,7 +230,7 @@ h1 {
   height: 411px;
 }
 
-.work-content h4 {
+.work-content h2 {
   font-weight: 700;
   font-size: 64px;
   line-height: 100%;
@@ -287,7 +287,7 @@ h1 {
   height: 294px;
 }
 
-.together-content h4 {
+.together-content h2 {
   font-family: Inter, sans-serif;
   font-weight: 700;
   font-size: 64px;
@@ -343,7 +343,7 @@ h1 {
   height: 294px;
 }
 
-.extension-content h4 {
+.extension-content h2 {
   font-weight: 700;
   font-size: 64px;
   line-height: 100%;
@@ -398,7 +398,7 @@ h1 {
   height: 411px;
 }
 
-.customise-content h4 {
+.customise-content h2 {
   font-weight: 700;
   font-size: 64px;
   line-height: 100%;
@@ -436,7 +436,7 @@ h1 {
   height: 191px;
 }
 
-.pricing-header h4 {
+.pricing-header h2 {
   font-weight: 700;
   font-size: 72px;
   line-height: 100%;
@@ -478,7 +478,7 @@ h1 {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.free-cart h4 {
+.free-cart h3 {
   font-weight: 600;
   font-size: 24px;
   line-height: 100%;
@@ -543,7 +543,7 @@ h1 {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.personal-cart h4 {
+.personal-cart h3 {
   font-weight: 600;
   font-size: 24px;
   line-height: 100%;
@@ -605,7 +605,7 @@ h1 {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.organize-cart h4 {
+.organize-cart h3 {
   font-family: Inter, sans-serif;
   font-weight: 600;
   font-size: 24px;
@@ -663,7 +663,7 @@ h1 {
   color: #fff;
 }
 
-.your-work-container h4 {
+.your-work-container h2 {
   font-weight: 700;
   font-size: 64px;
   line-height: 100%;
@@ -705,7 +705,7 @@ h1 {
   height: 324px;
 }
 
-.data-content h4 {
+.data-content h2 {
   font-weight: 700;
   font-size: 64px;
   line-height: 100%;
@@ -822,7 +822,7 @@ h1 {
   height: 468px;
 }
 
-.app-content h4 {
+.app-content h2 {
   font-weight: 700;
   font-size: 64px;
   line-height: 100%;
@@ -996,7 +996,7 @@ h1 {
   width: 100px;
 }
 
-.role h2{
+.role h3{
   font-size: 22px;
   font-weight: 700;
   color: #212529;
@@ -1011,7 +1011,7 @@ h1 {
   margin-bottom: 20px;
 }
 
-.next-card-role h2{
+.next-card-role h3{
   font-size: 22px;
   font-weight: 700;
   margin-bottom: 20px;
@@ -1321,7 +1321,8 @@ div.btm-left a:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 30px;box-sizing: border-box;
+    gap: 30px;
+    box-sizing: border-box;
     margin: 0 auto;
 
   }
@@ -1357,7 +1358,7 @@ div.btm-left a:hover {
     height: 391px;
   }
 
-  .your-work-container h4 {
+  .your-work-container h2 {
     font-size: 60px;
   }
 
@@ -1366,7 +1367,7 @@ div.btm-left a:hover {
     height: 390px;
   }
 
-  .data-content h4 {
+  .data-content h2 {
     font-size: 60px;
   }
 
@@ -1384,7 +1385,7 @@ div.btm-left a:hover {
     height: 400px;
   }
 
-  .app-content h4 {
+  .app-content h2 {
     font-size: 59px;
   }
 
@@ -1414,7 +1415,7 @@ div.btm-left a:hover {
     flex: 1;
   }
 
-  .hero-content h4 {
+  .hero-content h2 {
     font-size: 54px;
   }
 
@@ -1437,7 +1438,7 @@ div.btm-left a:hover {
     flex: 1;
   }
 
-  .work-content h4 {
+  .work-content h2 {
     font-size: 50px;
     background-position: left;
   }
@@ -1480,7 +1481,7 @@ div.btm-left a:hover {
     flex: 1;
   }
 
-  .extension-content h4 {
+  .extension-content h2 {
     margin-top: 20px;
     font-size: 54px;
   }
@@ -1509,7 +1510,7 @@ div.btm-left a:hover {
     flex: 1;
   }
 
-  .your-work-container  h4 {
+  .your-work-container  h2 {
     text-align: center;
     background-position:  bottom center;
   }
@@ -1566,7 +1567,7 @@ div.btm-left a:hover {
     flex: 1;
   }
 
-  .app-content h4 {
+  .app-content h2 {
     font-size: 54px;
   }
 
@@ -1636,7 +1637,7 @@ div.btm-left a:hover {
     justify-content: space-between;
   }
 
-  .hero-content h4 {
+  .hero-content h2 {
     font-size: 36px;
   }
 
@@ -1665,7 +1666,7 @@ div.btm-left a:hover {
     justify-content: space-between;
   }
 
-  .work-content h4 {
+  .work-content h2 {
     font-size: 36px;
   }
 
@@ -1695,7 +1696,7 @@ div.btm-left a:hover {
     justify-content: space-between;
   }
 
-  .together-content h4 {
+  .together-content h2 {
     background-position: center;
     background-size: 320px;
     font-size: 36px;
@@ -1724,7 +1725,7 @@ div.btm-left a:hover {
     justify-content: space-between;
   }
 
-  .extension-content h4 {
+  .extension-content h2 {
     font-size: 36px;
     background-position: bottom left;
     background-size: 70%;
@@ -1752,7 +1753,7 @@ div.btm-left a:hover {
     justify-content: space-between;
   }
 
-  .customise-content h4 {
+  .customise-content h2 {
     font-size: 36px;
     background-position: bottom center;
     background-size: 60%;
@@ -1771,7 +1772,7 @@ div.btm-left a:hover {
     justify-content: space-between;
   }
 
-  .pricing-header h4 {
+  .pricing-header h2 {
     font-size: 36px;
     background-position: bottom center;
     background-size: 50%;
@@ -1792,7 +1793,7 @@ div.btm-left a:hover {
     height: 500px;
   }
 
-  .your-work-container h4 {
+  .your-work-container h2 {
     font-size: 36px;
     background-position: bottom center;
     background-size: 50%;
@@ -1830,7 +1831,7 @@ div.btm-left a:hover {
     gap: 30px;
   }
 
-  .data-content h4 {
+  .data-content h2 {
     font-size: 36px;
   }
 
@@ -1858,7 +1859,7 @@ div.btm-left a:hover {
     height: 500px;
   }
 
-  .app-content h4 {
+  .app-content h2 {
     font-size: 36px;
   }
 
@@ -1888,10 +1889,10 @@ div.btm-left a:hover {
     height: auto;
     min-height: 350px;
     flex: none;
-    padding: 24px 20px;
+    padding: 24px 20px
   }
 
-  .ternimonial-header h4 {
+  .ternimonial-header h2 {
     font-size: 36px;
   }
 
