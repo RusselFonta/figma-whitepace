@@ -5,7 +5,7 @@
   --text-color: #212529;
   --white: #fff;
   --border-color: #eee;
-  --font-family: inter, sans-serif;
+  --font-family: Inter, sans-serif;
 }
 
 * {
@@ -45,7 +45,7 @@ header {
 .nav-content {
   width: 100%;
   max-width: 1920px;
-  min-height: 80px;
+  height: 80px;
   padding: 16px 50px;
   display: flex;
   justify-content: space-between;
@@ -141,7 +141,7 @@ header {
   text-decoration: none;
 }
 
-/* 3. Hero section */
+/* 3. Hero section*/
 
 .hero-section {
   width: 100%;
@@ -373,7 +373,7 @@ header {
   height: 479px;
 }
 
-/* 7. Customise section */
+/* 7. Customise section*/
 
 .customise-section {
   width: 100%;
@@ -458,34 +458,6 @@ header {
   line-height: 1.6;
 }
 
-/* Image selectors */
-
-.sponsor img {
-  width: auto;
-  height: auto;
-  max-width: 100%;
-  max-height: 100%;
-}
-
-.app-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.card-content img {
-  width: 75px;
-  margin-bottom: 40px;
-}
-
-.user-info img {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-}
-
-/* Pricing cards */
-
 .price-list-container {
   width: 100%;
   max-width: 1200px;
@@ -501,14 +473,13 @@ header {
   flex: 1;
   width: 100%;
   max-width: 400px;
-  min-width: 0;
   padding: 40px 32px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 25px;
   border-radius: 10px;
-  box-shadow: 0 0 30px rgb(141 141 141 / 15%);
+  box-shadow: 0 0 30px rgba(141, 141, 141, 0.15);
   transform: scale(1);
   transition:
     transform 0.3s ease,
@@ -554,7 +525,7 @@ header {
 .free-card:hover,
 .personal-card:hover,
 .organization-card:hover {
-  box-shadow: 0 0 30px rgb(80 77 77 / 20%);
+  box-shadow: 0 0 30px rgba(80, 77, 77, 0.2);
   transform: scale(1.04);
 }
 
@@ -606,7 +577,7 @@ header {
   color: var(--white);
 }
 
-/* 9. Your work section */
+/* 9. Your work section*/
 
 .your-work-section {
   width: 100%;
@@ -646,7 +617,7 @@ header {
   text-align: center;
 }
 
-/* 10. Your data section */
+/* 10. Your data section*/
 
 .your-data {
   width: 100%;
@@ -702,7 +673,7 @@ header {
   object-fit: contain;
 }
 
-/* 11. Sponsors section */
+/*11. Sponsors section*/
 
 .our-sponsors {
   width: 100%;
@@ -750,7 +721,14 @@ header {
   align-items: center;
 }
 
-/* 12. Favorite apps section */
+.sponsor img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* 12. Favorite apps section*/
 
 .app-section {
   width: 100%;
@@ -779,6 +757,12 @@ header {
   height: 470px;
 }
 
+.app-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .app-content {
   flex: 1;
   min-width: 0;
@@ -802,7 +786,7 @@ header {
   line-height: 1.6;
 }
 
-/* 13. Testimonials section */
+/* 13. Testimonials section*/
 
 .testimonial-section {
   width: 100%;
@@ -850,7 +834,6 @@ header {
   flex: 1;
   width: 100%;
   max-width: 400px;
-  min-width: 0;
   padding: 40px 32px;
   display: flex;
   flex-direction: column;
@@ -877,12 +860,17 @@ header {
 .testimonial-card-one:hover,
 .testimonial-card-two:hover,
 .testimonial-card-three:hover {
-  box-shadow: 0 0 30px rgb(80 77 77 / 20%);
+  box-shadow: 0 0 30px rgba(80, 77, 77, 0.2);
   transform: scale(1.04);
 }
 
 .card-content {
   border-bottom: 1px solid var(--border-color);
+}
+
+.card-content img {
+  width: 75px;
+  margin-bottom: 40px;
 }
 
 .card-content p {
@@ -898,6 +886,13 @@ header {
   gap: 15px;
   padding-top: 15px;
   border-top: 1px solid var(--border-color);
+}
+
+.user-info img {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  border-radius: 50%;
 }
 
 .user-info div {
@@ -928,7 +923,7 @@ header {
   line-height: 1.6;
 }
 
-/* 14. Try Whitepace section */
+/*  14. Try Whitepace section */
 
 .try-whitepace-section {
   width: 100%;
@@ -973,7 +968,7 @@ header {
   align-items: center;
 }
 
-/* 15. Footer */
+/* 15. Footer*/
 
 .info-section {
   padding: 80px 20px;
@@ -1045,16 +1040,10 @@ header {
 
 .product-info a,
 .resource-info a,
-.company-info a,
-.btm-left a {
-  color: var(--white);
-  text-decoration: none;
-}
-
-.product-info a,
-.resource-info a,
 .company-info a {
+  color: var(--white);
   font-size: 15px;
+  text-decoration: none;
   transition: color 0.2s ease;
 }
 
@@ -1105,6 +1094,11 @@ header {
   font-size: 14px;
 }
 
+.btm-left a {
+  color: var(--white);
+  text-decoration: none;
+}
+
 .btm-left a:hover {
   opacity: 0.8;
 }
@@ -1120,9 +1114,7 @@ header {
   display: none;
 }
 
-/* 16. Large screens */
-
-@media (width <= 1440px) {
+@media screen and (max-width: 1440px) {
   .nav-content {
     padding: 16px 24px;
   }
@@ -1156,9 +1148,9 @@ header {
   }
 }
 
-/* 17. Tablet screens */
 
-@media (width <= 1220px) {
+
+@media screen and (max-width: 1220px) {
   .nav-link {
     display: none;
   }
@@ -1205,9 +1197,12 @@ header {
   }
 }
 
-/* 18. Smaller tablets */
 
-@media (width <= 985px) {
+@media screen and (max-width: 985px) {
+  .nav-btn a {
+    display: none;
+  }
+
   .hero-container,
   .work-container,
   .extension-container,
@@ -1382,9 +1377,9 @@ header {
   }
 }
 
-/* 19. Mobile screens */
+/* 19. Mobile screens*/
 
-@media (width <= 440px) {
+@media screen and (max-width: 440px) {
   .nav-content {
     padding: 16px 20px;
   }
