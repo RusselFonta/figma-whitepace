@@ -5,7 +5,7 @@
   --text-color: #212529;
   --white: #fff;
   --border-color: #eee;
-  --font-family: Inter, sans-serif;
+  --font-family: inter, sans-serif;
 }
 
 * {
@@ -141,14 +141,14 @@ header {
   text-decoration: none;
 }
 
-/* 3. Hero section*/
+/* 3. Hero section */
 
 .hero-section {
   width: 100%;
   padding: 80px 20px;
   color: var(--white);
   background-color: var(--primary-color);
-  background-image: url("asset/image/hero-background.svg");
+  background-image: url(../image/hero-background.svg);
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -218,9 +218,7 @@ header {
   padding: 80px 20px;
   display: flex;
   flex-direction: column;
-  background-image: url("asset/image/work-together-bki.svg");
   background-position: left 30%;
-  background-repeat: no-repeat;
   background-size: 25%;
 }
 
@@ -247,7 +245,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url("asset/image/custoomise-h1-image.svg");
+  background-image: url(../image/custoomise-h1-image.svg);
   background-repeat: no-repeat;
 }
 
@@ -313,7 +311,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url("asset/image/work-together-h1-image.svg");
+  background-image: url(../image/work-together-h1-image.svg);
   background-repeat: no-repeat;
 }
 
@@ -356,7 +354,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url("asset/image/custoomise-h1-image.svg");
+  background-image: url(../image/custoomise-h1-image.svg);
   background-repeat: no-repeat;
 }
 
@@ -373,7 +371,7 @@ header {
   height: 479px;
 }
 
-/* 7. Customise section*/
+/* 7. Customise section */
 
 .customise-section {
   width: 100%;
@@ -409,7 +407,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url("asset/image/custoomise-h1-image.svg");
+  background-image: url(../image/custoomise-h1-image.svg);
   background-repeat: no-repeat;
 }
 
@@ -446,7 +444,7 @@ header {
   font-size: 72px;
   font-weight: 700;
   line-height: 1;
-  background-image: url("asset/image/price-h1-image.svg");
+  background-image: url(../image/price-h1-image.svg);
   background-repeat: no-repeat;
   background-size: 400px;
   background-position: bottom;
@@ -479,7 +477,7 @@ header {
   align-items: flex-start;
   gap: 25px;
   border-radius: 10px;
-  box-shadow: 0 0 30px rgba(141, 141, 141, 0.15);
+  box-shadow: 0 0 30px rgb(141 141 141 / 15%);
   transform: scale(1);
   transition:
     transform 0.3s ease,
@@ -525,7 +523,7 @@ header {
 .free-card:hover,
 .personal-card:hover,
 .organization-card:hover {
-  box-shadow: 0 0 30px rgba(80, 77, 77, 0.2);
+  box-shadow: 0 0 30px rgb(80 77 77 / 20%);
   transform: scale(1.04);
 }
 
@@ -546,12 +544,6 @@ header {
   display: flex;
   align-items: center;
   gap: 19px;
-}
-
-.price-list li img,
-.personal-list li img,
-.org-list li img {
-  flex-shrink: 0;
 }
 
 .price-btn,
@@ -577,13 +569,13 @@ header {
   color: var(--white);
 }
 
-/* 9. Your work section*/
+/* 9. Your work section */
 
 .your-work-section {
   width: 100%;
   padding: 80px 20px;
   background-color: var(--primary-color);
-  background-image: url("asset/image/BACKGROUNG.svg");
+  background-image: url(../image/BACKGROUNG.svg);
   background-position: top left;
   background-repeat: no-repeat;
 }
@@ -605,7 +597,7 @@ header {
   font-weight: 700;
   line-height: 1;
   text-align: center;
-  background-image: url("asset/image/backroung.svg");
+  background-image: url(../image/backroung.svg);
   background-position: bottom right;
   background-repeat: no-repeat;
 }
@@ -617,7 +609,7 @@ header {
   text-align: center;
 }
 
-/* 10. Your data section*/
+/* 10. Your data section */
 
 .your-data {
   width: 100%;
@@ -648,7 +640,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url("asset/image/price-h1-image.svg");
+  background-image: url(../image/price-h1-image.svg);
   background-repeat: no-repeat;
   background-size: 50%;
   background-position: right bottom;
@@ -673,7 +665,7 @@ header {
   object-fit: contain;
 }
 
-/*11. Sponsors section*/
+/* 11. Sponsors section */
 
 .our-sponsors {
   width: 100%;
@@ -697,7 +689,7 @@ header {
   font-weight: 700;
   line-height: 1;
   text-align: center;
-  background-image: url("asset/image/price-h1-image.svg");
+  background-image: url(../image/price-h1-image.svg);
   background-repeat: no-repeat;
   background-position: bottom right;
 }
@@ -728,14 +720,14 @@ header {
   max-height: 100%;
 }
 
-/* 12. Favorite apps section*/
+/* 12. Favorite apps section */
 
 .app-section {
   width: 100%;
   padding: 80px 20px;
   color: var(--white);
   background-color: var(--primary-color);
-  background-image: url("asset/image/hero-background.svg");
+  background-image: url(../image/hero-background.svg);
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -786,7 +778,7 @@ header {
   line-height: 1.6;
 }
 
-/* 13. Testimonials section*/
+/* 13. Testimonials section */
 
 .testimonial-section {
   width: 100%;
@@ -815,7 +807,7 @@ header {
   font-weight: 700;
   line-height: 1;
   text-align: center;
-  background-image: url("asset/image/price-h1-image.svg");
+  background-image: url(../image/price-h1-image.svg);
   background-repeat: no-repeat;
   background-position: bottom right;
 }
@@ -860,7 +852,7 @@ header {
 .testimonial-card-one:hover,
 .testimonial-card-two:hover,
 .testimonial-card-three:hover {
-  box-shadow: 0 0 30px rgba(80, 77, 77, 0.2);
+  box-shadow: 0 0 30px rgb(80 77 77 / 20%);
   transform: scale(1.04);
 }
 
@@ -895,6 +887,12 @@ header {
   border-radius: 50%;
 }
 
+.price-list li img,
+.personal-list li img,
+.org-list li img {
+  flex-shrink: 0;
+}
+
 .user-info div {
   flex: 1;
   min-width: 0;
@@ -923,7 +921,7 @@ header {
   line-height: 1.6;
 }
 
-/*  14. Try Whitepace section */
+/* 14. Try Whitepace section */
 
 .try-whitepace-section {
   width: 100%;
@@ -968,7 +966,7 @@ header {
   align-items: center;
 }
 
-/* 15. Footer*/
+/* 15. Footer */
 
 .info-section {
   padding: 80px 20px;
@@ -1047,6 +1045,13 @@ header {
   transition: color 0.2s ease;
 }
 
+/* Footer link styles */
+
+.btm-left a {
+  color: var(--white);
+  text-decoration: none;
+}
+
 .product-info a:hover,
 .resource-info a:hover,
 .company-info a:hover {
@@ -1094,11 +1099,6 @@ header {
   font-size: 14px;
 }
 
-.btm-left a {
-  color: var(--white);
-  text-decoration: none;
-}
-
 .btm-left a:hover {
   opacity: 0.8;
 }
@@ -1114,7 +1114,9 @@ header {
   display: none;
 }
 
-@media screen and (max-width: 1440px) {
+/* Responsive layouts */
+
+@media (width <= 1440px) {
   .nav-content {
     padding: 16px 24px;
   }
@@ -1148,9 +1150,7 @@ header {
   }
 }
 
-
-
-@media screen and (max-width: 1220px) {
+@media (width <= 1220px) {
   .nav-link {
     display: none;
   }
@@ -1197,8 +1197,7 @@ header {
   }
 }
 
-
-@media screen and (max-width: 985px) {
+@media (width <= 985px) {
   .nav-btn a {
     display: none;
   }
@@ -1377,9 +1376,9 @@ header {
   }
 }
 
-/* 19. Mobile screens*/
+/* 19. Mobile screens */
 
-@media screen and (max-width: 440px) {
+@media (width <= 440px) {
   .nav-content {
     padding: 16px 20px;
   }
