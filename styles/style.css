@@ -148,7 +148,7 @@ header {
   padding: 80px 20px;
   color: var(--white);
   background-color: var(--primary-color);
-  background-image: url(../image/hero-background.svg);
+  background-image: url("../image/hero-background.svg");
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -245,7 +245,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url(../image/custoomise-h1-image.svg);
+  background-image: url("../image/custoomise-h1-image.svg");
   background-repeat: no-repeat;
 }
 
@@ -311,7 +311,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url(../image/work-together-h1-image.svg);
+  background-image: url("../image/work-together-h1-image.svg");
   background-repeat: no-repeat;
 }
 
@@ -354,7 +354,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url(../image/custoomise-h1-image.svg);
+  background-image: url("../image/custoomise-h1-image.svg");
   background-repeat: no-repeat;
 }
 
@@ -407,7 +407,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url(../image/custoomise-h1-image.svg);
+  background-image: url("../image/custoomise-h1-image.svg");
   background-repeat: no-repeat;
 }
 
@@ -444,7 +444,7 @@ header {
   font-size: 72px;
   font-weight: 700;
   line-height: 1;
-  background-image: url(../image/price-h1-image.svg);
+  background-image: url("../image/price-h1-image.svg");
   background-repeat: no-repeat;
   background-size: 400px;
   background-position: bottom;
@@ -575,7 +575,7 @@ header {
   width: 100%;
   padding: 80px 20px;
   background-color: var(--primary-color);
-  background-image: url(../image/BACKGROUNG.svg);
+  background-image: url("../image/BACKGROUNG.svg");
   background-position: top left;
   background-repeat: no-repeat;
 }
@@ -597,7 +597,7 @@ header {
   font-weight: 700;
   line-height: 1;
   text-align: center;
-  background-image: url(../image/backroung.svg);
+  background-image: url("../image/backroung.svg");
   background-position: bottom right;
   background-repeat: no-repeat;
 }
@@ -640,7 +640,7 @@ header {
   font-size: 64px;
   font-weight: 700;
   line-height: 1;
-  background-image: url(../image/price-h1-image.svg);
+  background-image: url("../image/price-h1-image.svg");
   background-repeat: no-repeat;
   background-size: 50%;
   background-position: right bottom;
@@ -689,7 +689,7 @@ header {
   font-weight: 700;
   line-height: 1;
   text-align: center;
-  background-image: url(../image/price-h1-image.svg);
+  background-image: url("../image/price-h1-image.svg");
   background-repeat: no-repeat;
   background-position: bottom right;
 }
@@ -727,7 +727,7 @@ header {
   padding: 80px 20px;
   color: var(--white);
   background-color: var(--primary-color);
-  background-image: url(../image/hero-background.svg);
+  background-image: url("../image/hero-background.svg");
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: scroll;
@@ -807,7 +807,7 @@ header {
   font-weight: 700;
   line-height: 1;
   text-align: center;
-  background-image: url(../image/price-h1-image.svg);
+  background-image: url("../image/price-h1-image.svg");
   background-repeat: no-repeat;
   background-position: bottom right;
 }
